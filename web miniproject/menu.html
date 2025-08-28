@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blood Donation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      text-align: center;
+    }
+
+    /* Logo Section */
+    .logo-bar {
+      margin-top: 40px;
+    }
+    .logo-bar img {
+      width: 150px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .logo-bar h1 {
+      font-size: 28px;
+      color: #b30000;
+      margin-top: 10px;
+    }
+
+    /* Explore Button */
+    .menu-button button {
+      margin-top: 20px;
+      background: red;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .menu-button button:hover {
+      background: darkred;
+    }
+
+    /* Hidden Menu */
+    .menu-container {
+      display: none;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 30px;
+      align-items: center;
+    }
+
+    .menu-container a button {
+      background: red;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 200px;
+    }
+    .menu-container a button:hover {
+      background: darkred;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo Section -->
+  <div class="logo-bar">
+    <img src="C:\Users\Dell\OneDrive\Pictures\logo.jpg" alt="Logo">
+    <h1>Blood Donation</h1>
+  </div>
+
+  <!-- Explore Button -->
+  <div class="menu-button">
+    <button onclick="showMenu()">Explore</button>
+  </div>
+
+  <!-- Hidden Menu -->
+  <div class="menu-container" id="menu">
+    <a href="menu.html"><button>Home</button></a>
+    <a href="about.html"><button>About Us</button></a>
+    <a href="contact.html"><button>Contact</button></a>
+    <a href="registration.html"><button>Register</button></a>
+    <a href="login.html"><button>Login</button></a> <!-- ✅ Login page link added -->
+    <a href="search.html"><button>Search</button></a>
+  </div>
+
+  <script>
+    function showMenu() {
+      document.getElementById("menu").style.display = "flex";
+    }
+  </script>
+
+</body>
+</html>

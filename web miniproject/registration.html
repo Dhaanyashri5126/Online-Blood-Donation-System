@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Donor Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #b30000;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn-submit {
+      background: red;
+      color: white;
+    }
+    .btn-submit:hover {
+      background: darkred;
+    }
+
+    .btn-reset {
+      background: #f1f1f1;
+      border: 1px solid #ccc;
+    }
+    .btn-reset:hover {
+      background: #e0e0e0;
+    }
+
+    .btn-back {
+      background: gray;
+      color: white;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .btn-back:hover {
+      background: darkgray;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Donor Registration</h2>
+    <form>
+      <label>Full Name</label>
+      <input type="text" name="name" required>
+
+      <label>Age</label>
+      <input type="number" name="age" min="18" required>
+
+      <label>Gender</label>
+      <select name="gender" required>
+        <option value="">-- Select --</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label>Blood Group</label>
+      <select name="blood" required>
+        <option value="">-- Select --</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+      </select>
+
+      <label>Phone</label>
+      <input type="tel" name="phone" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <div class="btn-container">
+        <button type="submit" class="btn btn-submit">Submit</button>
+        <button type="reset" class="btn btn-reset">Reset</button>
+      </div>
+    </form>
+
+    <a href="menu.html" class="btn-back">Back to Menu</a>
+  </div>
+</body>
+</html>
